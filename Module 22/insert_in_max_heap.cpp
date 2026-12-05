@@ -9,6 +9,7 @@ int main() {
     {
         cin >> v[i];
     }
+    
     int val;
     cin >> val;
     v.push_back(val);
